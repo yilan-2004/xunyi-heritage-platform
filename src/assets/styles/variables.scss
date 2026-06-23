@@ -1,0 +1,63 @@
+// =========================================================
+// 寻遗 · 全局样式变量
+// =========================================================
+
+// ---------- 色彩 ----------
+$color-bg:          #F6F1E7;   // 页面背景(宣纸色)
+$color-bg-soft:     #EFE7D6;   // 卡片浅底
+$color-paper:       #FBF7EE;   // 卡片表面
+$color-text:        #2B2926;   // 主文字
+$color-text-soft:   #6B655C;   // 次文字
+$color-text-mute:   #9A9384;   // 弱化文字
+
+$color-vermilion:   #A64036;   // 朱砂红(主色)
+$color-vermilion-2: #C5675C;   // 朱砂红浅
+$color-indigo:      #315C5A;   // 黛青色
+$color-indigo-2:    #4D8582;   // 黛青浅
+$color-gold:        #B9975B;   // 辅助金
+$color-gold-2:      #D4B27C;   // 金浅
+
+$color-line:        #E8E1D5;   // 浅边框
+$color-line-2:      #D9CFB8;   // 中等边框
+$color-line-3:      #B7AC91;   // 强调边框
+
+// 状态
+$color-success: #6B8E5A;
+$color-warning: #C99A3B;
+$color-danger:  #B8463F;
+$color-info:    #6B7E94;
+
+// ---------- 阴影 ----------
+$shadow-sm:  0 2px 8px rgba(43, 41, 38, 0.06);
+$shadow-md:  0 6px 20px rgba(43, 41, 38, 0.08);
+$shadow-lg:  0 12px 40px rgba(43, 41, 38, 0.12);
+$shadow-card: 0 4px 16px rgba(43, 41, 38, 0.08);
+$shadow-hover: 0 10px 32px rgba(166, 64, 54, 0.16);
+
+// ---------- 圆角 ----------
+$radius-sm: 4px;
+$radius-md: 8px;
+$radius-lg: 14px;
+$radius-xl: 22px;
+$radius-pill: 999px;
+
+// ---------- 字体 ----------
+$font-cn: 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', '宋体', '楷体', serif;
+$font-cn-sans: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+$font-deco: 'STKaiti', 'KaiTi', '楷体', serif;
+
+// ---------- 间距 ----------
+$gap-xs: 4px;
+$gap-sm: 8px;
+$gap-md: 16px;
+$gap-lg: 24px;
+$gap-xl: 40px;
+$gap-2xl: 64px;
+
+// ---------- 容器 ----------
+$container-max: 1240px;
+$header-h: 72px;
+
+// ---------- 缓动 ----------
+$ease-soft: cubic-bezier(0.22, 0.61, 0.36, 1);
+$ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);

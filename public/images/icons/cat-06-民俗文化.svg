@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+    <circle cx="200" cy="200" r="180" fill="#FBF7EE" stroke="#B9975B" stroke-width="3"/>
+    <circle cx="200" cy="200" r="160" fill="none" stroke="#B9975B" stroke-width="0.6" stroke-dasharray="4 3"/>
+    <circle cx="200" cy="200" r="110" fill="#B9975B" opacity="0.1"/>
+    <circle cx="200" cy="200" r="100" fill="#B9975B"/>
+    <text x="200" y="245" text-anchor="middle" fill="#FBF7EE" font-family="STKaiti, KaiTi, serif" font-size="130" font-weight="bold">俗</text>
+    </svg>

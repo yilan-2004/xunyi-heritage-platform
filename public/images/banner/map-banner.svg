@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 500" width="1600" height="500" preserveAspectRatio="xMidYMid slice">
+    <rect width="1600" height="500" fill="#EFE7D6"/>
+    <!-- 卷轴展开效果 -->
+    <rect x="40" y="80" width="1520" height="340" fill="#FBF7EE" stroke="#A64036" stroke-width="3"/>
+    <rect x="40" y="80" width="30" height="340" fill="#A64036" opacity="0.85"/>
+    <rect x="1530" y="80" width="30" height="340" fill="#A64036" opacity="0.85"/>
+    <!-- 简笔地图轮廓 -->
+    <path d="M180,300 Q300,260 380,290 T580,290 T780,280 T980,300 T1180,290 T1380,310 L1400,330 L1320,360 L1180,330 L980,360 L780,330 L580,360 L380,330 L240,350 Z" 
+          fill="#315C5A" opacity="0.2" stroke="#315C5A" stroke-width="1.5"/>
+    <!-- 8 个省份光点 -->
+    <g fill="#A64036">
+      <circle cx="480" cy="320" r="6"/>  <!-- 江苏 -->
+      <circle cx="540" cy="290" r="6"/>  <!-- 浙江 -->
+      <circle cx="600" cy="240" r="6"/>  <!-- 北京 -->
+      <circle cx="380" cy="320" r="6"/>  <!-- 四川 -->
+      <circle cx="600" cy="350" r="6"/>  <!-- 广东 -->
+      <circle cx="660" cy="320" r="6"/>  <!-- 福建 -->
+      <circle cx="380" cy="270" r="6"/>  <!-- 陕西 -->
+      <circle cx="320" cy="350" r="6"/>  <!-- 云南 -->
+    </g>
+    <!-- 主文字 -->
+    <text x="1000" y="200" text-anchor="middle" fill="#2B2926" font-family="STKaiti" font-size="60" letter-spacing="0.25em">非遗地图</text>
+    <text x="1000" y="250" text-anchor="middle" fill="#A64036" font-family="serif" font-size="20" letter-spacing="0.5em">CULTURAL MAP</text>
+    <text x="1000" y="290" text-anchor="middle" fill="#6B655C" font-family="serif" font-size="16" letter-spacing="0.2em">一图览尽中华非遗,八省览尽千年底蕴</text>
+    </svg>

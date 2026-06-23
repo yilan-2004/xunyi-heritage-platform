@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 600" width="1600" height="600" preserveAspectRatio="xMidYMid slice">
+    <rect width="1600" height="600" fill="#2B2926"/>
+    <defs>
+      <radialGradient id="moon" cx="0.85" cy="0.3">
+        <stop offset="0" stop-color="#F6F1E7" stop-opacity="0.9"/>
+        <stop offset="1" stop-color="#F6F1E7" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <circle cx="1360" cy="180" r="80" fill="url(#moon)"/>
+    <circle cx="1360" cy="180" r="50" fill="#F6F1E7" opacity="0.6"/>
+    <!-- 远山 -->
+    <path d="M0,360 L160,280 L320,330 L500,250 L680,310 L860,260 L1040,320 L1220,270 L1380,310 L1600,260 L1600,600 L0,600 Z" fill="#315C5A" opacity="0.4"/>
+    <!-- 中山 -->
+    <path d="M0,440 L200,360 L420,420 L640,340 L880,400 L1100,350 L1320,420 L1600,360 L1600,600 L0,600 Z" fill="#315C5A" opacity="0.65"/>
+    <!-- 近山 -->
+    <path d="M0,520 L240,460 L480,500 L720,440 L960,500 L1200,460 L1440,520 L1600,480 L1600,600 L0,600 Z" fill="#1a1815" opacity="0.85"/>
+    <!-- 飞鸟 -->
+    <g fill="#F6F1E7" opacity="0.7">
+      <path d="M180,140 Q190,135 200,140 Q210,135 220,140" stroke="#F6F1E7" stroke-width="1.5" fill="none"/>
+      <path d="M260,100 Q268,95 276,100 Q284,95 292,100" stroke="#F6F1E7" stroke-width="1.5" fill="none"/>
+      <path d="M340,160 Q348,155 356,160 Q364,155 372,160" stroke="#F6F1E7" stroke-width="1.5" fill="none"/>
+    </g>
+    <!-- 主文字 -->
+    <text x="800" y="280" text-anchor="middle" fill="#F6F1E7" font-family="STKaiti, KaiTi, serif" font-size="76" letter-spacing="0.3em">寻  千  年  遗  韵</text>
+    <text x="800" y="340" text-anchor="middle" fill="#B9975B" font-family="serif" font-size="22" letter-spacing="0.5em">S E E K I N G   H E R I T A G E</text>
+    <!-- 印章 -->
+    <g transform="translate(900,440)">
+      <rect x="0" y="0" width="80" height="80" fill="#A64036"/>
+      <text x="40" y="55" text-anchor="middle" fill="#F6F1E7" font-family="STKaiti, KaiTi, serif" font-size="40" font-weight="bold">遗</text>
+    </g>
+    </svg>
